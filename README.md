@@ -2,7 +2,7 @@
 
 Static, bilingual website for [spotjar.app](https://spotjar.app). Plain HTML, CSS and vanilla JavaScript, with no build step, framework, analytics or external runtime requests.
 
-The design follows the Flutter app's light palette and shapes in `app-spotjar/lib/ui/core/themes/`: cream `#F6F1E8`, cards `#FFFCF7`, charcoal `#2B2421`, petrol `#247E76` and orange `#F4772E`. Fredoka and Inter are self-hosted. The landing pages work with JavaScript disabled; JavaScript only handles language preference and first-visit detection.
+The design follows the Flutter app's light palette and shapes in `app-spotjar/lib/ui/core/themes/`: cream `#F6F1E8`, cards `#FFFCF7`, charcoal `#2B2421`, petrol `#247E76` and orange `#F4772E`. Fredoka and Inter are self-hosted. The landing pages work with JavaScript disabled; JavaScript only handles language preference and first-visit detection. Dedicated feature sections introduce Shake the Jar and SpotSwipe, alongside saving places, trip planning, packing, travel wishes, trip memories and medals.
 
 ## Structure
 
@@ -49,13 +49,24 @@ The four `img/marker-*.svg` files come from `../app-spotjar/assets/images/marker
 
 Keep exported web artwork in `img/` so the existing deployment includes it. Source PNGs remain in the app. Screenshots have WebP sources and JPEG fallbacks in `img/`; update both language versions when replacing them.
 
-The three landing-page screenshots come from `../Marketing/Mocks/v1.1.3/`, exported at 560 × 1216 pixels in both formats:
+The landing pages use current, localized app screenshots captured in the iPhone Air
+simulator (iOS 26.4). They show the real Flutter screens with in-memory demo data,
+using the light theme. Each language has its own WebP source and JPEG fallback,
+exported at 560 × 1216 pixels:
 
-| Website asset (WebP and JPEG) | Marketing source |
+| Website asset (`-de` / `-en`, WebP and JPEG) | Screen |
 | --- | --- |
-| `app-spot-list` | `2.png` — populated spot list |
-| `app-trip-route` | `5.png` — Kyoto trip map |
-| `app-trip-days` | `4.png` — Kyoto day plan |
+| `app-spot-list` | Saved places grouped by country |
+| `app-shake-jar` | A spot drawn from the Jar |
+| `app-spot-swipe` | Voting in a local two-person Kyoto group preview |
+| `app-spot-map` | Saved spots on the native Vienna map |
+| `app-trip-days` | Places arranged by travel day |
+
+The repeatable demo entrypoint and export instructions live in [tools/](tools/README.md).
+The preview reads existing spots and trips once, then closes the database. All
+preview interactions run in memory and do not change the normal app data. Preserve visible
+map attribution when replacing captures. Earlier, unused screenshots remain in
+`img/` and `images/mocks/` as historical assets.
 
 ## Deploying
 
