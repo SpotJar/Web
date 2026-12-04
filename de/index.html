@@ -24,6 +24,7 @@
   <link rel="stylesheet" href="../css/base.css">
   <link rel="stylesheet" href="../css/landing.css">
   <script src="../js/lang.js" defer></script>
+  <script src="../js/download.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Zum Inhalt</a>
@@ -36,10 +37,7 @@
           <a class="pill" href="#discover">Funktionen</a>
           <a class="pill" href="#app">Die App</a>
         </nav>
-        <nav class="language-switch" aria-label="Sprache">
-          <a href="../" lang="en" hreflang="en">EN</a>
-          <a href="./" lang="de" hreflang="de" aria-current="page">DE</a>
-        </nav>
+        <a class="btn site-header__download" href="#download" data-app-download>App laden</a>
       </div>
     </div>
   </header>
@@ -123,10 +121,19 @@
       <div class="section-heading"><h2 class="heading--accent" id="app-title">In der <span class="text-highlight"><span class="sentence-end">App.</span></span></h2><p>Die Screenshots zeigen fiktive Orte und Reisen. Mit „AI“ markierte Bilder sind KI-generiert.</p></div>
       <div class="app-shots"><figure class="app-shot"><figcaption><h3>Orte</h3><p>Nach Ländern gruppiert, mit Suche und Kategoriefiltern.</p></figcaption><div class="app-shot__frame"><picture><source srcset="../img/app-spot-list-de.webp" type="image/webp"><img src="../img/app-spot-list-de.jpg" alt="Nach Ländern sortierte Orte mit Suchfunktion und Kategorien in SpotJar." width="560" height="1216" loading="lazy" decoding="async"></picture></div></figure><figure class="app-shot"><figcaption><h3>Karte</h3><p>Deine gespeicherten Orte auf einen Blick.</p></figcaption><div class="app-shot__frame"><picture><source srcset="../img/app-spot-map-de.webp" type="image/webp"><img src="../img/app-spot-map-de.jpg" alt="Fiktive Beispielorte auf der SpotJar-Karte." width="560" height="1216" loading="lazy" decoding="async"></picture></div></figure><figure class="app-shot"><figcaption><h3>Reisen</h3><p>Orte nach Reisetagen sortiert.</p></figcaption><div class="app-shot__frame"><picture><source srcset="../img/app-trip-days-de.webp" type="image/webp"><img src="../img/app-trip-days-de.jpg" alt="Reiseplan mit Orten, die nach Reisetagen geordnet sind." width="560" height="1216" loading="lazy" decoding="async"></picture></div></figure></div>
     </section>
-    <section class="download container" aria-labelledby="download-title">
+    <section class="download container" id="download" aria-labelledby="download-title">
       <div class="download__inner"><div><h2 class="heading--accent" id="download-title">SpotJar <span class="text-highlight text-highlight--orange"><span class="sentence-end">herunterladen.</span></span></h2><p class="download__lead">Verfügbar im App Store und bei Google Play.</p><div class="store-badges"><a class="store-badge" href="https://apps.apple.com/at/app/spotjar/id6803794730" aria-label="Im App Store herunterladen"><img src="../images/badges/app-store.svg" alt="Im App Store herunterladen" width="180" height="60"></a><a class="store-badge" href="https://play.google.com/store/apps/details?id=com.spotjar.app&amp;hl=gsw"><img src="../images/badges/google-play.svg" alt="Bei Google Play herunterladen" width="180" height="60"></a></div></div><img src="../img/illustrations/spotjar-full.svg" alt="" width="700" height="1100" loading="lazy" decoding="async"></div>
     </section>
   </main>
-  <footer class="site-footer"><div class="container site-footer__inner"><div class="site-footer__brand"><a class="site-footer__logo" href="./" aria-label="SpotJar Startseite"><img src="../images/logo_lightMode.png" alt="SpotJar" width="1060" height="368" loading="lazy" decoding="async"></a><p>© 2026 SpotJar</p></div><ul><li><a href="./datenschutz/">Datenschutz</a></li><li><a href="./impressum/">Impressum</a></li></ul></div></footer>
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand"><a class="site-footer__logo" href="./" aria-label="SpotJar Startseite"><img src="../images/logo_lightMode.png" alt="SpotJar" width="1060" height="368" loading="lazy" decoding="async"></a><p>© 2026 SpotJar</p></div>
+      <ul><li><a href="./datenschutz/">Datenschutz</a></li><li><a href="./impressum/">Impressum</a></li></ul>
+      <nav class="language-switch" aria-label="Sprache">
+        <a href="../" lang="en" hreflang="en">EN</a>
+        <a href="./" lang="de" hreflang="de" aria-current="page">DE</a>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>

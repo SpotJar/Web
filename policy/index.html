@@ -18,7 +18,7 @@
   <link rel="preload" href="../fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../css/base.css">
   <link rel="stylesheet" href="../css/policy.css">
-  <script src="/js/lang.js"></script>
+  <script src="../js/lang.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -31,10 +31,6 @@
       </a>
       <div class="site-header__actions">
         <a class="pill" href="../imprint/">Imprint</a>
-        <nav class="language-switch" aria-label="Language">
-          <a href="./" lang="en" hreflang="en" aria-current="page">EN</a>
-          <a href="../de/datenschutz/" lang="de" hreflang="de">DE</a>
-        </nav>
       </div>
     </div>
   </header>
@@ -383,6 +379,10 @@
         <li><a href="../">Home</a></li>
         <li><a href="../imprint/">Imprint</a></li>
       </ul>
+      <nav class="language-switch" aria-label="Language">
+        <a href="./" lang="en" hreflang="en" aria-current="page">EN</a>
+        <a href="../de/datenschutz/" lang="de" hreflang="de">DE</a>
+      </nav>
     </div>
   </footer>
 </body>

@@ -2,7 +2,7 @@
 
 Static, bilingual website for [spotjar.app](https://spotjar.app). Plain HTML, CSS and vanilla JavaScript, with no build step, framework, analytics or external runtime requests.
 
-The design follows the Flutter app's light palette and shapes in `app-spotjar/lib/ui/core/themes/`: cream `#F6F1E8`, cards `#FFFCF7`, charcoal `#2B2421`, petrol `#247E76` and orange `#F4772E`. Fredoka and Inter are self-hosted. The landing pages work with JavaScript disabled; JavaScript only handles language preference and first-visit detection. Dedicated feature sections introduce Shake the Jar and SpotSwipe, alongside saving places, trip planning, packing, travel wishes, trip memories and medals.
+The design follows the Flutter app's light palette and shapes in `app-spotjar/lib/ui/core/themes/`: cream `#F6F1E8`, cards `#FFFCF7`, charcoal `#2B2421`, petrol `#247E76` and orange `#F4772E`. Fredoka and Inter are self-hosted. JavaScript handles language preference, first-visit detection and store selection for the header download link. With JavaScript disabled, the header download link jumps to the section with both store links. Dedicated feature sections introduce Shake the Jar and SpotSwipe, alongside saving places, trip planning, packing, travel wishes, trip memories and medals.
 
 ## Structure
 
@@ -19,6 +19,7 @@ css/base.css                Shared app palette, typography, header and footer
 css/landing.css             Responsive landing-page layout
 css/policy.css              Legal and app-link pages
 js/lang.js                  Language detection and remembered language choice
+js/download.js              App Store or Google Play selection for the header link
 img/illustrations/          Optimized artwork copied from the app
 img/                        Screenshots, logos, markers and app icons
 fonts/                      Local variable WOFF2 fonts and licenses
@@ -74,3 +75,5 @@ map attribution when replacing captures. Earlier, unused screenshots remain in
 The existing GitHub Actions workflow deploys pushes to `main` to GitHub Pages. It copies the static files without a build step. This repository uses the custom domain `spotjar.app`; preserve `CNAME`, `.well-known/` and the `t/` and `j/` app-link pages.
 
 English pages live at the root and German pages under `de/`. Keep both versions in sync, including language-switch links and `hreflang` metadata. Asset and navigation paths are relative so the site can also be previewed under a repository subpath.
+
+On the default English URLs, the site uses the first supported browser language and falls back to English. The language switch in each footer saves the visitor’s choice for future visits.

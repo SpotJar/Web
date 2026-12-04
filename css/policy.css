@@ -193,6 +193,10 @@ tbody tr:nth-child(even) {
   padding-top: 40px;
 }
 
+.policy + .site-footer .language-switch {
+  margin-top: 16px;
+}
+
 .policy .ai-marker {
   display: flex;
   flex-wrap: wrap;

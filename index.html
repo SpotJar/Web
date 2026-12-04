@@ -24,6 +24,7 @@
   <link rel="stylesheet" href="./css/base.css">
   <link rel="stylesheet" href="./css/landing.css">
   <script src="./js/lang.js" defer></script>
+  <script src="./js/download.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -36,10 +37,7 @@
           <a class="pill" href="#discover">Features</a>
           <a class="pill" href="#app">The app</a>
         </nav>
-        <nav class="language-switch" aria-label="Language">
-          <a href="./" lang="en" hreflang="en" aria-current="page">EN</a>
-          <a href="./de/" lang="de" hreflang="de">DE</a>
-        </nav>
+        <a class="btn site-header__download" href="#download" data-app-download>Get the app</a>
       </div>
     </div>
   </header>
@@ -123,10 +121,19 @@
       <div class="section-heading"><h2 class="heading--accent" id="app-title">Inside the <span class="text-highlight"><span class="sentence-end">app.</span></span></h2><p>The screenshots show fictional places and trips. Photos marked “AI” were generated with AI.</p></div>
       <div class="app-shots"><figure class="app-shot"><figcaption><h3>Places</h3><p>Grouped by country, with search and category filters.</p></figcaption><div class="app-shot__frame"><picture><source srcset="./img/app-spot-list-en.webp" type="image/webp"><img src="./img/app-spot-list-en.jpg" alt="Places sorted by country with search and category filters in SpotJar." width="560" height="1216" loading="lazy" decoding="async"></picture></div></figure><figure class="app-shot"><figcaption><h3>Map</h3><p>Find your saved places on the map.</p></figcaption><div class="app-shot__frame"><picture><source srcset="./img/app-spot-map-en.webp" type="image/webp"><img src="./img/app-spot-map-en.jpg" alt="Fictional demo places on the SpotJar map." width="560" height="1216" loading="lazy" decoding="async"></picture></div></figure><figure class="app-shot"><figcaption><h3>Trips</h3><p>Places sorted by day.</p></figcaption><div class="app-shot__frame"><picture><source srcset="./img/app-trip-days-en.webp" type="image/webp"><img src="./img/app-trip-days-en.jpg" alt="A trip plan with places organized by travel day." width="560" height="1216" loading="lazy" decoding="async"></picture></div></figure></div>
     </section>
-    <section class="download container" aria-labelledby="download-title">
+    <section class="download container" id="download" aria-labelledby="download-title">
       <div class="download__inner"><div><h2 class="heading--accent" id="download-title">Download <span class="text-highlight text-highlight--orange"><span class="sentence-end">SpotJar.</span></span></h2><p class="download__lead">Available on the App Store and Google Play.</p><div class="store-badges"><a class="store-badge" href="https://apps.apple.com/at/app/spotjar/id6803794730" aria-label="Download on the App Store"><img src="./images/badges/app-store.svg" alt="Download on the App Store" width="180" height="60"></a><a class="store-badge" href="https://play.google.com/store/apps/details?id=com.spotjar.app&amp;hl=gsw"><img src="./images/badges/google-play.svg" alt="Get it on Google Play" width="180" height="60"></a></div></div><img src="./img/illustrations/spotjar-full.svg" alt="" width="700" height="1100" loading="lazy" decoding="async"></div>
     </section>
   </main>
-  <footer class="site-footer"><div class="container site-footer__inner"><div class="site-footer__brand"><a class="site-footer__logo" href="./" aria-label="SpotJar home"><img src="./images/logo_lightMode.png" alt="SpotJar" width="1060" height="368" loading="lazy" decoding="async"></a><p>© 2026 SpotJar</p></div><ul><li><a href="./policy/">Privacy policy</a></li><li><a href="./imprint/">Imprint</a></li></ul></div></footer>
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand"><a class="site-footer__logo" href="./" aria-label="SpotJar home"><img src="./images/logo_lightMode.png" alt="SpotJar" width="1060" height="368" loading="lazy" decoding="async"></a><p>© 2026 SpotJar</p></div>
+      <ul><li><a href="./policy/">Privacy policy</a></li><li><a href="./imprint/">Imprint</a></li></ul>
+      <nav class="language-switch" aria-label="Language">
+        <a href="./" lang="en" hreflang="en" aria-current="page">EN</a>
+        <a href="./de/" lang="de" hreflang="de">DE</a>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>

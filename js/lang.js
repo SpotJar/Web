@@ -1,22 +1,34 @@
-/* Language auto-detect. First visit to an English page with a German browser
-   language goes to the German twin. Picking a language in the switcher is
-   remembered and wins over detection from then on. */
 (function () {
-  var KEY = 'spotjar-lang';
-  var DE = { '/': '/de/', '/policy/': '/de/datenschutz/', '/imprint/': '/de/impressum/', '/delete-account/': '/de/konto-loeschen/' };
-  var stored = null;
-  try { stored = localStorage.getItem(KEY); } catch (e) {}
+  const key = 'spotjar-lang';
+  const switcher = document.querySelector('.site-footer .language-switch');
+  if (!switcher) return;
 
-  var path = location.pathname.replace(/index\.html$/, '');
-  if (!stored && DE[path]) {
-    var langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
-    var first = String(langs[0] || '').toLowerCase();
-    if (first.indexOf('de') === 0) location.replace(DE[path] + location.search + location.hash);
+  let storedLanguage;
+  try {
+    storedLanguage = localStorage.getItem(key);
+  } catch {
+    // Keep both footer links usable if the browser blocks storage.
+    return;
   }
 
-  document.addEventListener('click', function (e) {
-    var a = e.target.closest && e.target.closest('.language-switch a[hreflang]');
-    if (!a) return;
-    try { localStorage.setItem(KEY, a.getAttribute('hreflang')); } catch (err) {}
+  switcher.addEventListener('click', function (event) {
+    const link = event.target.closest('a[hreflang]');
+    if (!link) return;
+    try { localStorage.setItem(key, link.hreflang); } catch {}
   });
+
+  // English is the default entry point. German URLs also work as direct links.
+  if (document.documentElement.lang !== 'en') return;
+
+  const browserLanguages = navigator.languages?.length ? navigator.languages : [navigator.language];
+  const browserLanguage = browserLanguages
+    .map(language => language.toLowerCase().split('-')[0])
+    .find(language => language === 'en' || language === 'de');
+  const preferredLanguage = storedLanguage === 'en' || storedLanguage === 'de' ? storedLanguage : browserLanguage;
+  if (preferredLanguage !== 'de') return;
+
+  const germanPage = new URL(switcher.querySelector('a[hreflang="de"]').href);
+  germanPage.search = location.search;
+  germanPage.hash = location.hash;
+  location.replace(germanPage.href);
 })();
