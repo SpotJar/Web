@@ -44,6 +44,7 @@ The illustrations come from `../app-spotjar/assets/images/illustrations/`. PNGs 
 | `save-a-spot.webp` | `onbaording_spotToJar.png` |
 | `plan-a-trip.webp` | `onbaording_jarToTrip.png` |
 | `pack-your-bag.webp` | `onbaording_packaging.png` |
+| `backpack.svg` | `backpack.svg` |
 
 The four `img/marker-*.svg` files come from `../app-spotjar/assets/images/marker/` (`marker_open.svg`, `marker_viewed.svg`, `marker_mustSee.svg`, and `marker_favorite.svg`).
 
@@ -58,13 +59,13 @@ exported at 560 × 1216 pixels:
 | --- | --- |
 | `app-spot-list` | Saved places grouped by country |
 | `app-shake-jar` | A spot drawn from the Jar |
-| `app-spot-swipe` | Voting in a local two-person Kyoto group preview |
-| `app-spot-map` | Saved spots on the native Vienna map |
+| `app-spot-swipe` | Voting in the fictional Silver Bend group preview |
+| `app-spot-map` | Fictional demo places on the native map |
 | `app-trip-days` | Places arranged by travel day |
 
-The repeatable demo entrypoint and export instructions live in [tools/](tools/README.md).
-The preview reads existing spots and trips once, then closes the database. All
-preview interactions run in memory and do not change the normal app data. Preserve visible
+The save, trip and packing sections also use three localized dark-theme captures
+with the `app-feature-` prefix. See [the capture and export instructions](tools/README.md).
+The simulator fixtures are fictional and use AI-badged photos. Preserve visible
 map attribution when replacing captures. Earlier, unused screenshots remain in
 `img/` and `images/mocks/` as historical assets.
 

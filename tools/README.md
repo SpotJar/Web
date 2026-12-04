@@ -1,27 +1,35 @@
 # App screenshots
 
-The website uses five iPhone Air screenshots in German and English. The preview
-in the sibling app checkout opens the real Flutter screens with seven fictional
-places and nine sample trips. Each place uses a generated photo with an AI badge
-added by the preview build. Seasonal decorations are disabled in this build so
-the screenshots show the standard app design year-round. The trip and place
-data are held in memory.
+The landing pages use native iPhone Air captures in WebP with JPEG fallbacks.
+Fixtures use fictional places with AI-badged photos, and the website preview
+disables seasonal decorations.
 
-Boot a separate iPhone Air simulator so installing the preview leaves the normal
-app installation alone. From the sibling `app-spotjar` checkout, run:
+## Feature section screenshots
+
+The save, trip and packing sections use the dark appearance from the reference
+artwork. Build the preview from the sibling `app-spotjar` checkout and use a
+separate booted iPhone Air simulator:
 
 ```sh
-flutter build ios --simulator --debug --target tool/website_preview.dart \
+flutter build ios --simulator --debug --target tool/website_feature_preview.dart \
   --dart-define=SPOTJAR_WEBSITE_PREVIEW=true
-bash tool/capture_website_preview.sh SIMULATOR_UDID /tmp/spotjar-captures
+bash tool/capture_website_features.sh SIMULATOR_UDID /tmp/spotjar-feature-captures
 ```
 
-The capture script also saves the German trip overview and leaves it open in the
-simulator. From this website checkout, export the five screenshots per language:
+From this website checkout, export the three captures per language:
+
+```sh
+python3 tools/export_screenshots.py /tmp/spotjar-feature-captures --features
+```
+
+## Gallery and other feature screenshots
+
+Export the existing light-theme gallery, Shake the Jar and SpotSwipe captures
+with the same exporter and omit `--features`:
 
 ```sh
 python3 tools/export_screenshots.py /tmp/spotjar-captures
 ```
 
 The exporter writes 560 × 1216 px WebP/JPEG pairs. Keep the complete capture,
-including the map attribution. Raw screenshots remain outside the repository.
+including map attribution. Raw screenshots remain outside the repository.
