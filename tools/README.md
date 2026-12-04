@@ -1,37 +1,27 @@
 # App screenshots
 
-`app_screenshot_preview.dart` reads the simulator's existing saved places and
-trips once, closes the database, and opens the real Flutter screens with those
-same places and their existing images in disposable memory repositories.
-It does not insert, update or delete any normal app data. A two-person SpotSwipe
-preview uses a memory copy of the existing Kyoto trip; no online group is created.
-The normal app must already contain the Kyoto trip and its illustrated spots.
+The website uses five iPhone Air screenshots in German and English. The preview
+in the sibling app checkout opens the real Flutter screens with seven fictional
+places and nine sample trips. Each place uses a generated photo with an AI badge
+added by the preview build. Seasonal decorations are disabled in this build so
+the screenshots show the standard app design year-round. The trip and place
+data are held in memory.
 
-From the sibling `app-spotjar` checkout, preserve any existing preview entrypoint,
-then copy the file and run it on the already booted iPhone Air:
-
-```sh
-cp ../web-spotjar/tools/app_screenshot_preview.dart lib/website_preview.dart
-flutter run -d 431FB067-DB8C-4DE0-9F28-FBB67F4D645A \
-  --target lib/website_preview.dart --dart-define=SCREENSHOTS_DE=true
-```
-
-Use `SCREENSHOTS_DE=false` for English. Capture the spot list, a drawn Jar result,
-the SpotSwipe voting screen, the Vienna spot map and the Kathmandu day plan. Use spots
-that already have an image. The existing spot images match the twelve PNG
-illustrations in `../Marketing/spots_images/`; do not replace them with unrelated
-web photos or empty demo spots.
+Boot a separate iPhone Air simulator so installing the preview leaves the normal
+app installation alone. From the sibling `app-spotjar` checkout, run:
 
 ```sh
-xcrun simctl io 431FB067-DB8C-4DE0-9F28-FBB67F4D645A screenshot /tmp/captures/app-spot-swipe-de.png
-python3 tools/export_screenshots.py /tmp/captures
+flutter build ios --simulator --debug --target tool/website_preview.dart \
+  --dart-define=SPOTJAR_WEBSITE_PREVIEW=true
+bash tool/capture_website_preview.sh SIMULATOR_UDID /tmp/spotjar-captures
 ```
 
-Keep the complete capture, including map attribution. The exporter writes 560 ×
-1216 px WebP/JPEG pairs for the iPhone Air's 1260 × 2736 px screen. Raw captures
-remain outside the repository.
+The capture script also saves the German trip overview and leaves it open in the
+simulator. From this website checkout, export the five screenshots per language:
 
-After capturing, quit the preview, restore any previous `lib/website_preview.dart`
-and relaunch the normal `lib/main.dart` app. Restore its original language and
-appearance if changed during capture. The normal app will show its original
-stored places and trips.
+```sh
+python3 tools/export_screenshots.py /tmp/spotjar-captures
+```
+
+The exporter writes 560 × 1216 px WebP/JPEG pairs. Keep the complete capture,
+including the map attribution. Raw screenshots remain outside the repository.
