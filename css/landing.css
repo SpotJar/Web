@@ -79,6 +79,9 @@ h2 { font-size: clamp(2rem, 3.2vw, 3rem); font-weight: 650; letter-spacing: -.01
   .feature__visual:hover .feature__phone { transform: rotate(0); }
 }
 .feature__label { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; color: var(--teal-deep); font-family: var(--font-head); font-size: 1.125rem; font-weight: 550; }
+.swipe-map-preview { margin-top: 22px; }
+.swipe-map-preview summary { cursor: pointer; color: var(--teal-deep); font-weight: 600; }
+.swipe-map-preview img { width: min(100%, 240px); margin-top: 14px; border: 1px solid var(--line); border-radius: 22px; }
 .feature__note { margin-top: 22px; font-size: .75rem; }
 .feature__visual--demo { position: relative; display: grid; align-items: center; min-width: 0; isolation: isolate; overflow: hidden; }
 .feature__visual--demo .feature__phone { width: min(73%, 250px); z-index: 1; }
