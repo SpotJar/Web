@@ -134,21 +134,21 @@
         Jede Anfrage enthält technisch deine <strong>IP-Adresse</strong>. Gesendet wird nur, was
         in der Tabelle steht; deine Notizen, Kategorien und übrigen Orte gehen nicht mit.
       </p>
-      <div class="table-wrap" tabindex="0" role="region" aria-labelledby="services-caption">
-        <table>
-          <caption id="services-caption">Abfragen, Empfänger und Rechtsgrundlagen</caption>
-          <thead><tr><th scope="col">Dienst und Anbieter</th><th scope="col">Wofür und wann</th><th scope="col">Gesendet</th><th scope="col">Grundlage</th></tr></thead>
-          <tbody>
-            <tr><td>Apple Karten / MapKit (Apple, iOS)</td><td>Karte, Ortssuche, Wegzeiten</td><td>Kartenausschnitt; Suchtext und ungefährer Suchbereich (Koordinaten des Orts oder der Reiseregion); bei Wegzeiten Koordinaten zweier Orte und Verkehrsmittel</td><td>Art. 6 Abs. 1 lit. b</td></tr>
-            <tr><td>Google Maps SDK (Google, Android)</td><td>Kartenanzeige</td><td>Kartenausschnitt und technische Nutzungsdaten (<a href="https://policies.google.com/privacy?hl=de">Google</a>)</td><td>lit. b</td></tr>
-            <tr><td>Photon / OpenStreetMap (komoot, Android)</td><td>Ortssuche und Suche nach Ortsnamen aus geteilten Beiträgen</td><td>Suchtext; Suchbereich wie oben</td><td>lit. b</td></tr>
-            <tr><td>Geräte-Geocoder (Android, Google Play-Dienste)</td><td>Adresse zu Koordinaten</td><td>Koordinaten des Orts</td><td>lit. b</td></tr>
-            <tr><td>Google, Apple</td><td>Kurzlinks (<code>maps.app.goo.gl</code>, <code>maps.apple/p</code>) auflösen, höchstens fünf Weiterleitungen</td><td>der Link</td><td>lit. b</td></tr>
-            <tr><td>TikTok, Instagram (Meta)</td><td>Öffentliche Texte, Ortsangaben und Titelbilder geteilter Beiträge zur Ortserkennung</td><td>Beitrags- und Bildadressen; kein Login, keine Cookies</td><td>lit. b</td></tr>
-            <tr><td>Wikimedia Foundation, Inc., 1 Montgomery Street, Suite 1600, San Francisco, CA 94104, USA (Wikipedia, Wikidata, Commons)</td><td>Foto für Spots aus Links und Titelbild eines Trips (Region); Sehenswürdigkeiten beim Bearbeiten eines Trips</td><td>Koordinaten des Orts oder der Region (bei einem Land dessen Ländercode), Suchradius, Sprachcode, Name und Version der App; danach öffentliche Eintrags-IDs, Artikeltitel, Dateinamen</td><td>Foto: lit. f; Sehenswürdigkeiten: lit. b</td></tr>
-            <tr><td>Overpass API / OpenStreetMap (overpass-api.de)</td><td>Öffnungszeiten und Eintritt, wenn du einen Spot öffnest</td><td>Koordinaten und ein Radius von 75 m</td><td>lit. f</td></tr>
-            <tr><td>Geoapify (Android; iOS für öffentliche Verkehrsmittel)</td><td>Wegzeiten beim Bearbeiten eines Trips</td><td>Koordinaten zweier Orte, Verkehrsmittel, App-Schlüssel</td><td>lit. b</td></tr>
-            <tr><td>Apple Karten / Google Maps</td><td>Ort oder Route in Karten öffnen, erst nach deinem Tipp</td><td>Koordinaten, Namen oder Adressen der Orte</td><td>lit. b</td></tr>
+      <div class="table-wrap">
+        <table role="table">
+          <caption>Abfragen, Empfänger und Rechtsgrundlagen</caption>
+          <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Dienst und Anbieter</th><th role="columnheader" scope="col">Wofür und wann</th><th role="columnheader" scope="col">Gesendet</th><th role="columnheader" scope="col">Grundlage</th></tr></thead>
+          <tbody role="rowgroup">
+            <tr role="row"><th role="rowheader" scope="row">Apple Karten / MapKit (Apple, iOS)</th><td role="cell">Karte, Ortssuche, Wegzeiten</td><td role="cell">Kartenausschnitt; Suchtext und ungefährer Suchbereich (Koordinaten des Orts oder der Reiseregion); bei Wegzeiten Koordinaten zweier Orte und Verkehrsmittel</td><td role="cell">Art. 6 Abs. 1 lit. b</td></tr>
+            <tr role="row"><th role="rowheader" scope="row">Google Maps SDK (Google, Android)</th><td role="cell">Kartenanzeige</td><td role="cell">Kartenausschnitt und technische Nutzungsdaten (<a href="https://policies.google.com/privacy?hl=de">Google</a>)</td><td role="cell">lit. b</td></tr>
+            <tr role="row"><th role="rowheader" scope="row">Photon / OpenStreetMap (komoot, Android)</th><td role="cell">Ortssuche und Suche nach Ortsnamen aus geteilten Beiträgen</td><td role="cell">Suchtext; Suchbereich wie oben</td><td role="cell">lit. b</td></tr>
+            <tr role="row"><th role="rowheader" scope="row">Geräte-Geocoder (Android, Google Play-Dienste)</th><td role="cell">Adresse zu Koordinaten</td><td role="cell">Koordinaten des Orts</td><td role="cell">lit. b</td></tr>
+            <tr role="row"><th role="rowheader" scope="row">Google, Apple</th><td role="cell">Kurzlinks (<code>maps.app.goo.gl</code>, <code>maps.apple/p</code>) auflösen, höchstens fünf Weiterleitungen</td><td role="cell">der Link</td><td role="cell">lit. b</td></tr>
+            <tr role="row"><th role="rowheader" scope="row">TikTok, Instagram (Meta)</th><td role="cell">Öffentliche Texte, Ortsangaben und Titelbilder geteilter Beiträge zur Ortserkennung</td><td role="cell">Beitrags- und Bildadressen; kein Login, keine Cookies</td><td role="cell">lit. b</td></tr>
+            <tr role="row"><th role="rowheader" scope="row">Wikimedia Foundation, Inc., 1 Montgomery Street, Suite 1600, San Francisco, CA 94104, USA (Wikipedia, Wikidata, Commons)</th><td role="cell">Foto für Spots aus Links und Titelbild eines Trips (Region); Sehenswürdigkeiten beim Bearbeiten eines Trips</td><td role="cell">Koordinaten des Orts oder der Region (bei einem Land dessen Ländercode), Suchradius, Sprachcode, Name und Version der App; danach öffentliche Eintrags-IDs, Artikeltitel, Dateinamen</td><td role="cell">Foto: lit. f; Sehenswürdigkeiten: lit. b</td></tr>
+            <tr role="row"><th role="rowheader" scope="row">Overpass API / OpenStreetMap (overpass-api.de)</th><td role="cell">Öffnungszeiten und Eintritt, wenn du einen Spot öffnest</td><td role="cell">Koordinaten und ein Radius von 75 m</td><td role="cell">lit. f</td></tr>
+            <tr role="row"><th role="rowheader" scope="row">Geoapify (Android; iOS für öffentliche Verkehrsmittel)</th><td role="cell">Wegzeiten beim Bearbeiten eines Trips</td><td role="cell">Koordinaten zweier Orte, Verkehrsmittel, App-Schlüssel</td><td role="cell">lit. b</td></tr>
+            <tr role="row"><th role="rowheader" scope="row">Apple Karten / Google Maps</th><td role="cell">Ort oder Route in Karten öffnen, erst nach deinem Tipp</td><td role="cell">Koordinaten, Namen oder Adressen der Orte</td><td role="cell">lit. b</td></tr>
           </tbody>
         </table>
       </div>

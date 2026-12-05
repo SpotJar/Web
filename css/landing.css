@@ -142,6 +142,7 @@ h2 { font-size: clamp(2rem, 3.2vw, 3rem); font-weight: 650; letter-spacing: -.01
   .app-shot figcaption { min-height: 120px; }
 }
 @media (max-width: 760px) {
+  main { overflow-wrap: anywhere; }
   h1 { font-size: clamp(2.8rem, 8.6vw, 4rem); }
   .hero { padding: 38px 0 48px; }
   .hero__inner { grid-template-columns: 1fr; gap: 38px; }
@@ -151,6 +152,10 @@ h2 { font-size: clamp(2rem, 3.2vw, 3rem); font-weight: 650; letter-spacing: -.01
   .hero__visual { width: min(100%, 410px); justify-self: center; gap: 18px; }
   .hero__art { padding-inline: 35px; }
   .hero__jar { max-width: 300px; }
+  .hero__route { width: min(115%, calc(100% + var(--gutter))); }
+  .hero__caption { width: auto; margin-inline-start: 0; justify-self: end; padding-inline: 8px; white-space: normal; }
+  .hero__caption-text { flex: 0 1 auto; }
+  .sentence-end { white-space: normal; }
   .journey__steps { grid-template-columns: 1fr; gap: 22px; padding-block: 28px; }
   .journey__steps li { gap: 16px; align-items: center; }
   .journey p { max-width: none; }
@@ -166,7 +171,7 @@ h2 { font-size: clamp(2rem, 3.2vw, 3rem); font-weight: 650; letter-spacing: -.01
   .packing__inner { grid-template-columns: 1fr; gap: 24px; }
   .packing__demo { width: min(100%, 420px); justify-self: center; }
   .app-shots { grid-template-columns: 1fr; gap: 24px; max-width: 420px; margin-inline: auto; }
-  .app-shot { display: grid; grid-template-columns: 1fr 1.1fr; gap: 14px; align-items: center; padding: 24px 18px; }
+  .app-shot { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 14px; align-items: center; padding: 24px 18px; }
   .app-shot figcaption { min-height: auto; }
   .app-shot__frame { border-radius: 22px; padding: 4px; }
   .app-shot__frame img { border-radius: 17px; }

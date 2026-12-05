@@ -8,6 +8,7 @@
   margin: 0 auto;
   padding: 56px var(--gutter) 96px;
   line-height: 1.7;
+  overflow-wrap: anywhere;
 }
 
 .policy__head {
@@ -79,6 +80,10 @@
   font-size: 0.9em;
 }
 
+.policy .pill {
+  white-space: normal;
+}
+
 .policy .address {
   padding: 16px 20px;
   border-radius: 16px;
@@ -134,18 +139,14 @@
   text-decoration: underline;
 }
 
-/* Tables scroll sideways on small screens instead of squeezing. */
 .table-wrap {
-  overflow-x: auto;
   margin-top: 16px;
   border: 1px solid var(--line);
   border-radius: 16px;
-  -webkit-overflow-scrolling: touch;
 }
 
 table {
   width: 100%;
-  min-width: 560px;
   border-collapse: collapse;
   font-size: 0.9375rem;
   line-height: 1.5;
@@ -171,12 +172,67 @@ th {
   font-weight: 600;
 }
 
-tbody tr:last-child td {
+tbody tr:last-child > * {
   border-bottom: 0;
 }
 
 tbody tr:nth-child(even) {
   background: var(--surface);
+}
+
+@media (max-width: 640px) {
+  .table-wrap {
+    overflow: hidden;
+  }
+
+  .table-wrap table,
+  .table-wrap caption,
+  .table-wrap tbody,
+  .table-wrap tr,
+  .table-wrap th,
+  .table-wrap td {
+    display: block;
+  }
+
+  .table-wrap thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .table-wrap tbody tr {
+    padding: 16px;
+    border-top: 1px solid var(--line);
+  }
+
+  .table-wrap caption {
+    padding: 12px 16px;
+  }
+
+  .table-wrap th,
+  .table-wrap td {
+    padding: 0;
+    border: 0;
+  }
+
+  .table-wrap td {
+    margin-top: 8px;
+  }
+
+  .table-wrap td::before {
+    display: block;
+    color: var(--text-strong);
+    font-weight: 600;
+  }
+
+  .table-wrap td:nth-child(2)::before { content: "What for and when" / ""; }
+  .table-wrap td:nth-child(3)::before { content: "Sent" / ""; }
+  .table-wrap td:nth-child(4)::before { content: "Basis" / ""; }
+  .table-wrap:lang(de) td:nth-child(2)::before { content: "Wofür und wann" / ""; }
+  .table-wrap:lang(de) td:nth-child(3)::before { content: "Gesendet" / ""; }
+  .table-wrap:lang(de) td:nth-child(4)::before { content: "Grundlage" / ""; }
 }
 
 /* Visible marker for anything that still has to be filled in before going live. */
