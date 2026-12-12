@@ -24,6 +24,11 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # full history, so the sitemap gets real lastmod dates
+
+      - name: Set sitemap lastmod dates
+        run: python3 tools/update_sitemap.py
 
       - name: Collect site files
         run: |
@@ -37,6 +42,8 @@ jobs:
           cp images/ai_marker-lightMode.png images/ai_marker-darkMode.png _site/images/
           cp images/logo_lightMode.png _site/images/
           cp favicon.ico apple-touch-icon.png robots.txt sitemap.xml CNAME .nojekyll _site/
+          # IndexNow ownership key (public by design).
+          cp 8aa5193521f894bb182fa9723c702949.txt _site/
           # Only the web fonts go online, not the source TTFs.
           find _site/fonts -type f ! -name '*.woff2' ! -name 'OFL-*' -delete
 
@@ -48,3 +55,12 @@ jobs:
 
       - id: deployment
         uses: actions/deploy-pages@v4
+
+      # Tell Bing and other IndexNow engines that the pages changed.
+      # A failed ping never fails the deploy.
+      - name: Ping IndexNow
+        run: |
+          curl -fsS -X POST https://api.indexnow.org/indexnow \
+            -H 'Content-Type: application/json; charset=utf-8' \
+            -d '{"host":"spotjar.app","key":"8aa5193521f894bb182fa9723c702949","keyLocation":"https://spotjar.app/8aa5193521f894bb182fa9723c702949.txt","urlList":["https://spotjar.app/","https://spotjar.app/de/","https://spotjar.app/policy/","https://spotjar.app/de/datenschutz/","https://spotjar.app/imprint/","https://spotjar.app/de/impressum/","https://spotjar.app/delete-account/","https://spotjar.app/de/konto-loeschen/"]}' \
+            || echo "IndexNow ping failed (ignored)"

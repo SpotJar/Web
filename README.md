@@ -77,3 +77,10 @@ The existing GitHub Actions workflow deploys pushes to `main` to GitHub Pages. I
 English pages live at the root and German pages under `de/`. Keep both versions in sync, including language-switch links and `hreflang` metadata. Asset and navigation paths are relative so the site can also be previewed under a repository subpath.
 
 On the default English URLs, the site uses the first supported browser language and falls back to English. The language switch in each footer saves the visitor’s choice for future visits.
+
+## SEO upkeep
+
+- Every indexable page carries its own title, description, Open Graph/Twitter card and JSON-LD in `<head>`. The social cards use `img/og-en.jpg` and `img/og-de.jpg` (1200×630).
+- `tools/update_sitemap.py` writes `<lastmod>` into `sitemap.xml` from git history. The deploy workflow runs it, so dates stay honest. Run it locally after adding a page.
+- After each deploy the workflow pings IndexNow. The key file is `8aa5193521f894bb182fa9723c702949.txt` in the repo root; the key is public by design.
+- GitHub Pages cannot send custom HTTP headers. Each page sets a Content-Security-Policy and referrer policy through `<meta>`. HSTS, `X-Content-Type-Options` and `X-Frame-Options` need real response headers, for example from a CDN in front of the domain.
