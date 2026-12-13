@@ -49,6 +49,7 @@ h2 { font-size: clamp(2rem, 3.2vw, 3rem); font-weight: 650; letter-spacing: -.01
 .journey__steps li:nth-child(2) .journey__number { background: #ffdccb; color: #a9411d; }
 .journey__steps li:nth-child(3) .journey__number { background: #e8ddeb; color: #72517c; }
 .journey h3 { font-size: 1.25rem; font-weight: 600; margin: 0 0 6px; }
+.journey__steps a { display: inline-block; margin-top: 8px; font-size: .875rem; font-weight: 600; }
 .journey p { font-size: .8125rem; line-height: 1.7; max-width: 245px; }
 .feature { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(32px, 7vw, 100px); margin-top: var(--section-space); }
 .feature__intro { margin-top: 24px; font-size: .9375rem; line-height: 1.85; }
@@ -234,6 +235,10 @@ h2 { font-size: clamp(2rem, 3.2vw, 3rem); font-weight: 650; letter-spacing: -.01
 .scope { max-width: 600px; text-align: center; font-size: .9375rem; }
 .scope + .download { margin-top: 28px; }
 .download a, .download strong { color: var(--surface); }
+.guide__trail { display: flex; flex-wrap: wrap; gap: 6px 12px; margin-bottom: 20px; font-size: .875rem; }
+.guide__trail > * + *::before { content: "/"; margin-right: 12px; color: var(--text-muted); }
+.guide__related ul { padding-left: 1.25em; margin: 16px 0 0; }
+.guide__related li + li { margin-top: 10px; }
 .guide h1 { font-size: clamp(2.2rem, 5vw, 4rem); text-wrap: balance; }
 .guide h2 { margin-top: 44px; font-size: clamp(1.6rem, 3vw, 2rem); color: var(--teal-deep); }
 .guide > p:first-of-type { font-size: 1.125rem; }

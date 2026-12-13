@@ -1,0 +1,14 @@
+# GitHub Pages does not read this file. For an Nginx proxy or equivalent edge rules:
+# 1. Enable Enforce HTTPS in GitHub Pages. If terminating HTTP at the proxy,
+#    put this redirect in its port 80 server block instead:
+#    return 301 https://spotjar.app$request_uri;
+# 2. Confirm all subdomains support HTTPS before enabling includeSubDomains.
+# 3. In the HTTPS server block, replace CSP_REPORT_URL with your HTTPS collector.
+#    Review reports for a week before switching to Content-Security-Policy.
+#    The two script hashes cover the inline app-link scripts in t/ and j/ respectively.
+add_header Strict-Transport-Security "max-age=31536000; includeSubDomains" always;
+add_header X-Content-Type-Options "nosniff" always;
+add_header X-Frame-Options "DENY" always;
+add_header Referrer-Policy "strict-origin-when-cross-origin" always;
+add_header Reporting-Endpoints 'csp="CSP_REPORT_URL"' always;
+add_header Content-Security-Policy-Report-Only "default-src 'self'; script-src 'self' 'sha256-nZjzbhJMFfoi8VyMiqqkwE7ISdyRv0qSIXoX75IyM/4=' 'sha256-dzKqRo16FeJmc9x6t/4SgWY2HSybE6p0ttTanlqa6vc='; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; report-to csp; report-uri CSP_REPORT_URL" always;
