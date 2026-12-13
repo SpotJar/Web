@@ -33,7 +33,7 @@ jobs:
       - name: Collect site files
         run: |
           mkdir _site
-          cp -r index.html policy imprint delete-account de css js img fonts _site/
+          cp -r index.html save-places vs llms.txt policy imprint delete-account de css js img fonts _site/
           # Trip and invite links, plus the
           # files that let iOS and Android open such a link in the app.
           cp -r t j .well-known _site/
@@ -62,5 +62,5 @@ jobs:
         run: |
           curl -fsS -X POST https://api.indexnow.org/indexnow \
             -H 'Content-Type: application/json; charset=utf-8' \
-            -d '{"host":"spotjar.app","key":"8aa5193521f894bb182fa9723c702949","keyLocation":"https://spotjar.app/8aa5193521f894bb182fa9723c702949.txt","urlList":["https://spotjar.app/","https://spotjar.app/de/","https://spotjar.app/policy/","https://spotjar.app/de/datenschutz/","https://spotjar.app/imprint/","https://spotjar.app/de/impressum/","https://spotjar.app/delete-account/","https://spotjar.app/de/konto-loeschen/"]}' \
+            -d '{"host":"spotjar.app","key":"8aa5193521f894bb182fa9723c702949","keyLocation":"https://spotjar.app/8aa5193521f894bb182fa9723c702949.txt","urlList":["https://spotjar.app/","https://spotjar.app/de/","https://spotjar.app/policy/","https://spotjar.app/de/datenschutz/","https://spotjar.app/imprint/","https://spotjar.app/de/impressum/","https://spotjar.app/delete-account/","https://spotjar.app/de/konto-loeschen/","https://spotjar.app/save-places/", "https://spotjar.app/de/save-places/", "https://spotjar.app/vs/swipesights/", "https://spotjar.app/de/vs/swipesights/"]}' \
             || echo "IndexNow ping failed (ignored)"

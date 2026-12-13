@@ -19,9 +19,9 @@ h2 { font-size: clamp(2rem, 3.2vw, 3rem); font-weight: 650; letter-spacing: -.01
 .hero__lead { max-width: 510px; margin-top: 26px; font-size: 1.0625rem; line-height: 1.8; }
 .hero__actions { display: flex; align-items: center; flex-wrap: wrap; gap: 18px 24px; margin-top: 30px; }
 .store-badges { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
-.store-badge { display: inline-block; width: 162px; flex-shrink: 0; border-radius: 9px; transition: transform .2s ease; }
+.store-badge { display: inline-block; width: clamp(132px, 50% - 4px, 162px); flex-shrink: 0; border-radius: 9px; transition: transform .2s ease; }
 .store-badge:hover { transform: translateY(-2px); }
-.store-badge img { width: 162px; height: 54px; }
+.store-badge img { width: 100%; height: auto; }
 .text-link { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: .875rem; font-weight: 600; text-decoration: none; }
 .text-link svg { transition: transform .2s; }
 .text-link:hover svg { transform: translate(2px, -2px); }
@@ -39,7 +39,6 @@ h2 { font-size: clamp(2rem, 3.2vw, 3rem); font-weight: 650; letter-spacing: -.01
 .hero__art { position: relative; min-width: 0; width: 100%; display: grid; place-items: center; isolation: isolate; padding: 0 35px 28px; }
 /* Fade the backdrop fully inside its bounds; SVG filter shadows can clip in Safari. */
 .hero__art::before { content: ''; position: absolute; width: 100%; aspect-ratio: 1; z-index: -2; background: radial-gradient(closest-side, #e7e8da 30%, #e7e8da99 60%, #e7e8da00 100%); pointer-events: none; }
-.hero__jar { width: min(100%, 390px); transform: rotate(7deg); }
 .hero__route { position: absolute; z-index: -1; width: 115%; max-width: none; height: 115%; object-fit: contain; pointer-events: none; }
 .hero__caption { display: flex; align-items: center; gap: .5em; width: 66.6667%; margin-inline-start: 33.3333%; margin-top: -50px; font-family: var(--font-head); color: var(--teal-deep); font-size: min(1.25rem, 3.8cqi); font-weight: 600; line-height: 1.35; white-space: nowrap; transform: rotate(-4deg); }
 .hero__caption::before { content: ''; display: block; flex: 0 0 2.7em; width: 2.7em; aspect-ratio: 72 / 64; background: currentColor; mask: url('../img/doodles/arrow.svg?v=2') center / contain no-repeat; pointer-events: none; }
@@ -151,7 +150,6 @@ h2 { font-size: clamp(2rem, 3.2vw, 3rem); font-weight: 650; letter-spacing: -.01
   .hero__lead { font-size: 1rem; margin-top: 20px; }
   .hero__visual { width: min(100%, 410px); justify-self: center; gap: 18px; }
   .hero__art { padding-inline: 35px; }
-  .hero__jar { max-width: 300px; }
   .hero__route { width: min(115%, calc(100% + var(--gutter))); }
   .hero__caption { width: auto; margin-inline-start: 0; justify-self: end; padding-inline: 8px; white-space: normal; }
   .hero__caption-text { flex: 0 1 auto; }
@@ -217,4 +215,36 @@ h2 { font-size: clamp(2rem, 3.2vw, 3rem); font-weight: 650; letter-spacing: -.01
   .more-feature__icon { grid-row: span 2; align-self: start; margin: 0; }
   .more-feature h3 { max-width: none; font-size: 1.25rem; }
   .more-feature p { margin-top: 8px; }
+}
+
+.free-label { margin-top: 20px; font-weight: 700; color: var(--teal-deep); }
+.free-label + .hero__actions { margin-top: 8px; }
+.hero__art .feature__phone { transform: rotate(4deg); }
+.hero__visual .hero__caption { margin-top: -14px; }
+.answers, .founder, .guide { max-width: 760px; margin-block: var(--section-space); }
+.answers h2 { margin-bottom: 24px; }
+.answers details { border-block-start: 1px solid var(--border); }
+.answers summary { padding: 18px 0; cursor: pointer; color: var(--teal-deep); font-weight: 600; }
+.answers p { margin-bottom: 22px; }
+.founder { padding: clamp(24px, 4vw, 48px); background: #e6ebe1; border-radius: 28px; }
+.founder p, .guide p { margin-top: 16px; }
+.founder a { overflow-wrap: anywhere; }
+.reviews { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,240px),1fr)); gap: 20px; }
+.reviews h2 { grid-column: 1/-1; }
+.scope { max-width: 600px; text-align: center; font-size: .9375rem; }
+.scope + .download { margin-top: 28px; }
+.download a, .download strong { color: var(--surface); }
+.guide h1 { font-size: clamp(2.2rem, 5vw, 4rem); text-wrap: balance; }
+.guide h2 { margin-top: 44px; font-size: clamp(1.6rem, 3vw, 2rem); color: var(--teal-deep); }
+.guide > p:first-of-type { font-size: 1.125rem; }
+.guide .store-badges { margin-top: 14px; }
+@media (max-width: 760px) {
+  .site-footer ul { justify-content: flex-start; }
+  .hero__art .feature__phone { width: min(100%, 220px); }
+}
+@media (min-width: 360px) and (max-width: 760px) {
+  .site-header__nav .pill[href$="#faq"] { display: inline-flex; min-height: 44px; padding-inline: 8px; }
+}
+@media (max-width: 420px) {
+  .download__inner { padding-inline: 20px; }
 }

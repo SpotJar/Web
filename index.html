@@ -66,7 +66,57 @@
         }
       },
       {
-        "@type": "WebPage",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Isn’t a Google Maps list enough?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "If you just want pins, a Maps list works well. When Saturday comes and you can’t decide, shake your Jar for a spot that fits your day. For a group trip, swipe on each other’s picks and turn the matches into a daily plan."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I import a whole Google Maps list?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Share one place at a time. Open the place in Google Maps or Apple Maps, tap Share and choose SpotJar. Check the name and address before you keep it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I save a TikTok or Instagram post?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tap Share on the post and choose SpotJar. Check the suggested place or keep the post as an idea and add the location later."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is SpotJar free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. SpotJar is free to download and use on iPhone and Android."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use SpotJar offline without an account?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. You can save and organize personal spots on your device. You need a connection to look up places online and an account to plan group trips and vote with SpotSwipe."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens to my data?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Personal spots, notes and photos stay on your device. When you plan together, SpotJar stores the shared trip online so your group can see changes."
+            }
+          }
+        ],
         "@id": "https://spotjar.app/#webpage",
         "url": "https://spotjar.app/",
         "name": "SpotJar",
@@ -84,7 +134,9 @@
         }
       },
       {
-        "@type": "MobileApplication",
+        "@type": ["SoftwareApplication", "MobileApplication"],
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
         "@id": "https://spotjar.app/#app",
         "name": "SpotJar",
         "description": "Save your favorite places, find your next outing with Shake the Jar and plan a trip together with SpotSwipe. All in SpotJar.",
@@ -126,6 +178,7 @@
           <a class="pill" href="#how">How it works</a>
           <a class="pill" href="#discover">Features</a>
           <a class="pill" href="#app">The app</a>
+          <a class="pill" href="#faq">FAQ</a>
         </nav>
         <a class="btn site-header__download" href="#download" data-app-download>Get the app</a>
       </div>
@@ -136,16 +189,20 @@
       <div class="container hero__inner">
         <div class="hero__copy">
           <h1 class="heading--accent" id="hero-title">Save places.<br><span>Plan <span class="sentence-end">trips.</span></span></h1>
-          <p class="hero__lead">SpotJar is an app for saving places and planning trips, alone or with others. Collect your favorite spots, let your Jar pick your next outing or swipe with your travel crew to find a plan you all love.</p>
-          <div class="hero__actions"><div class="store-badges"><a class="store-badge" href="https://apps.apple.com/at/app/spotjar/id6803794730" aria-label="Download on the App Store"><img src="./images/badges/app-store.svg" alt="Download on the App Store" width="180" height="60"></a><a class="store-badge" href="https://play.google.com/store/apps/details?id=com.spotjar.app&amp;hl=gsw"><img src="./images/badges/google-play.svg" alt="Get it on Google Play" width="180" height="60"></a></div><a class="text-link" href="#how">Discover SpotJar<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div>
-          <p class="hero__note"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>No account needed to start, and your places stay on your device.</p>
+          <p class="hero__lead">For day-trippers and friends who save more places than they visit. Collect your spots in SpotJar, shake the Jar to pick one for today or swipe with your crew to agree on a trip.</p>
+          <p class="free-label">Free for iPhone and Android</p>
+          <div class="hero__actions"><div class="store-badges"><a class="store-badge" href="https://apps.apple.com/at/app/spotjar/id6803794730" aria-label="Download on the App Store"><img src="./images/badges/app-store.svg" alt="Download on the App Store" width="180" height="60"></a><a class="store-badge" href="https://play.google.com/store/apps/details?id=com.spotjar.app&amp;hl=gsw"><img src="./images/badges/google-play.svg" alt="Get it on Google Play" width="180" height="60"></a></div><a class="text-link" href="#how">See how it works<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div>
+          <p class="hero__note"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>No account needed to start. Save and organize your spots offline on your device.</p>
           <p class="hero__feature-label">Two ways to your next adventure</p>
           <div class="hero__features" aria-label="Explore features"><a href="#shake-the-jar">Shake the Jar</a><a href="#spotswipe">SpotSwipe</a></div>
         </div>
         <div class="hero__visual">
           <div class="hero__art">
             <img class="hero__route" src="./img/doodles/route.svg?v=3" alt="" width="560" height="620">
-            <img class="hero__jar" src="./img/illustrations/spotjar-full.svg" alt="Illustration of a glass jar filled with colorful map pins and place photos" width="700" height="1100" fetchpriority="high">
+            <picture class="feature__phone">
+              <source srcset="./img/app-spot-list-en.webp" type="image/webp">
+              <img src="./img/app-spot-list-en.jpg" alt="Saved spots grouped by country in SpotJar." width="560" height="1216" fetchpriority="high">
+            </picture>
             </div>
           <span class="hero__caption"><span class="hero__caption-text">All your spots, in one place.</span></span>
         </div>
@@ -153,11 +210,12 @@
     </section>
     <section class="journey container" id="how" aria-labelledby="journey-title">
       <h2 class="visually-hidden" id="journey-title">From the first tip to the last day of your trip.</h2>
-      <ol class="journey__steps"><li><span class="journey__number">01</span><div><h3>Save</h3><p>Share a place from Google Maps or Apple Maps to SpotJar.</p></div></li><li><span class="journey__number">02</span><div><h3>Plan</h3><p>Sort saved places into trip days, alone or with the people you travel with.</p></div></li><li><span class="journey__number">03</span><div><h3>Pack</h3><p>Check your packing list and open the route in Maps.</p></div></li></ol>
+      <ol class="journey__steps"><li><span class="journey__number">01</span><div><h3>Save</h3><p>Share a post from TikTok or Instagram, or a place from Google Maps or Apple Maps, with SpotJar.</p></div></li><li><span class="journey__number">02</span><div><h3>Plan</h3><p>Sort saved places into trip days, alone or with the people you travel with.</p></div></li><li><span class="journey__number">03</span><div><h3>Pack</h3><p>Check your packing list and open the route in Maps.</p></div></li></ol>
     </section>
     <section class="feature container" aria-labelledby="save-title">
       <div class="feature__visual feature__visual--save feature__visual--demo"><div class="feature__phone"><picture><source srcset="./img/app-feature-spot-list-en.webp" type="image/webp"><img src="./img/app-feature-spot-list-en.jpg" alt="Saved places grouped by country with filters and AI-labeled photos." width="560" height="1216" loading="lazy" decoding="async"></picture></div><img class="feature__demo-art" src="./img/illustrations/spotjar-full.svg" alt="" width="700" height="1100" loading="lazy" decoding="async"></div>
-      <div class="feature__copy"><h2 class="heading--accent" id="save-title">Keep your places in one list instead of <span class="text-highlight text-highlight--orange">chats and <span class="sentence-end">screenshots.</span></span></h2><p class="feature__intro">Use the share menu in Google Maps or Apple Maps to send a place to SpotJar. It fills in the name and address, and adds a free Wikimedia photo when it finds one.</p><ul class="feature-list"><li><div><h3>Notes and categories</h3><p>Add notes and categories, from a favorite café to your next hike.</p></div></li><li><div><h3>Search and filters</h3><p>Search, filters and colorful pins keep your places easy to find.</p></div></li></ul><div class="statuses"><span class="status status--open"><img src="./img/marker-open.svg" alt="" width="24" height="30" loading="lazy">To visit</span><span class="status status--viewed"><img src="./img/marker-viewed.svg" alt="" width="24" height="30" loading="lazy">Visited</span><span class="status status--mustSee"><img src="./img/marker-must-see.svg" alt="" width="24" height="30" loading="lazy">Must-see</span><span class="status status--favorite"><img src="./img/marker-favorite.svg" alt="" width="24" height="30" loading="lazy">Favorite</span></div></div>
+      <div class="feature__copy"><h2 class="heading--accent" id="save-title">Keep your places in one list instead of <span class="text-highlight text-highlight--orange">chats and <span class="sentence-end">screenshots.</span></span></h2><p class="feature__intro">See a spot in a TikTok or Instagram post? Share it with SpotJar. It looks for the place in the caption or location tag. Location unclear? Keep it as an idea.</p>
+        <p class="feature__intro">Use the share menu in Google Maps or Apple Maps to send a place to SpotJar. It fills in the name and address, and adds a free Wikimedia photo when it finds one.</p><ul class="feature-list"><li><div><h3>Notes and categories</h3><p>Add notes and categories, from a favorite café to your next hike.</p></div></li><li><div><h3>Search and filters</h3><p>Search, filters and colorful pins keep your places easy to find.</p></div></li></ul><div class="statuses"><span class="status status--open"><img src="./img/marker-open.svg" alt="" width="24" height="30" loading="lazy">To visit</span><span class="status status--viewed"><img src="./img/marker-viewed.svg" alt="" width="24" height="30" loading="lazy">Visited</span><span class="status status--mustSee"><img src="./img/marker-must-see.svg" alt="" width="24" height="30" loading="lazy">Must-see</span><span class="status status--favorite"><img src="./img/marker-favorite.svg" alt="" width="24" height="30" loading="lazy">Favorite</span></div></div>
     </section>
     <section class="discovery-intro container" id="discover" aria-labelledby="discover-title">
       <p>For spontaneous days &amp; shared adventures</p>
@@ -195,7 +253,7 @@
     </section>
     <section class="feature feature--reverse container" aria-labelledby="trip-title">
       <div class="feature__visual feature__visual--trip feature__visual--demo feature__visual--demo-right"><div class="feature__phone"><picture><source srcset="./img/app-feature-trip-days-en.webp" type="image/webp"><img src="./img/app-feature-trip-days-en.jpg" alt="A weekend trip with stops arranged by day." width="560" height="1216" loading="lazy" decoding="async"></picture></div><img class="feature__demo-art" src="./img/illustrations/spotjar-full.svg" alt="" width="700" height="1100" loading="lazy" decoding="async"></div>
-      <div class="feature__copy"><h2 class="heading--accent" id="trip-title">Sort your saved places into <span class="text-highlight">trip <span class="sentence-end">days.</span></span></h2><p class="feature__intro">Pick places from your list and arrange them day by day.</p><ul class="feature-list"><li><div><h3>Plan by day</h3><p>Arrange places by day and keep every stop in sight.</p></div></li><li><div><h3>Plan with others</h3><p>Invite your travel companions and plan your days together.</p></div></li><li><div><h3>Open in Maps</h3><p>Open your finished route in Google Maps or Apple Maps.</p></div></li></ul></div>
+      <div class="feature__copy"><h2 class="heading--accent" id="trip-title">Sort your saved places into <span class="text-highlight">trip <span class="sentence-end">days.</span></span></h2><p class="feature__intro">Add flights and stays with local times in each time zone. Keep tickets with your events and set a reminder for the day before.</p><ul class="feature-list"><li><div><h3>Plan by day</h3><p>Arrange places by day and keep every stop in sight.</p></div></li><li><div><h3>Plan with others</h3><p>Invite your travel companions and plan your days together.</p></div></li><li><div><h3>Open in Maps</h3><p>Open your finished route in Google Maps or Apple Maps.</p></div></li></ul></div>
     </section>
     <section class="packing container" aria-labelledby="pack-title">
       <div class="packing__inner"><div class="packing__copy"><h2 class="heading--accent" id="pack-title">A packing list for <span class="text-highlight text-highlight--orange"><span class="sentence-end">every trip.</span></span></h2><p class="feature__intro">Create your own templates, organize items into categories and check off what’s already in the bag. Your packing list goes with every trip.</p></div><div class="packing__demo feature__visual--demo"><div class="feature__phone"><picture><source srcset="./img/app-feature-packing-list-silver-bend-en.webp" type="image/webp"><img src="./img/app-feature-packing-list-silver-bend-en.jpg" alt="The Silver Bend trip packing checklist shows three of nine items packed." width="560" height="1216" loading="lazy" decoding="async"></picture></div><img class="feature__demo-art" src="./img/illustrations/backpack.svg" alt="" width="265" height="271" loading="lazy" decoding="async"></div></div>
@@ -212,14 +270,41 @@
       <div class="section-heading"><h2 class="heading--accent" id="app-title">Inside the <span class="text-highlight"><span class="sentence-end">app.</span></span></h2><p>The screenshots show fictional places and trips. Photos marked “AI” were generated with AI.</p></div>
       <div class="app-shots"><figure class="app-shot"><figcaption><h3>Places</h3><p>Grouped by country, with search and category filters.</p></figcaption><div class="app-shot__frame"><picture><source srcset="./img/app-spot-list-en.webp" type="image/webp"><img src="./img/app-spot-list-en.jpg" alt="Places sorted by country with search and category filters in SpotJar." width="560" height="1216" loading="lazy" decoding="async"></picture></div></figure><figure class="app-shot"><figcaption><h3>Map</h3><p>Find your saved places on the map.</p></figcaption><div class="app-shot__frame"><picture><source srcset="./img/app-spot-map-en.webp" type="image/webp"><img src="./img/app-spot-map-en.jpg" alt="Fictional demo places on the SpotJar map." width="560" height="1216" loading="lazy" decoding="async"></picture></div></figure><figure class="app-shot"><figcaption><h3>Trips</h3><p>Places sorted by day.</p></figcaption><div class="app-shot__frame"><picture><source srcset="./img/app-trip-days-en.webp" type="image/webp"><img src="./img/app-trip-days-en.jpg" alt="A trip plan with places organized by travel day." width="560" height="1216" loading="lazy" decoding="async"></picture></div></figure></div>
     </section>
+    <section class="container answers" id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Questions about SpotJar</h2>
+      <details><summary>Isn’t a Google Maps list enough?</summary><p>If you just want pins, a Maps list works well. When Saturday comes and you can’t decide, shake your Jar for a spot that fits your day. For a group trip, swipe on each other’s picks and turn the matches into a daily plan.</p></details>
+      <details><summary>Can I import a whole Google Maps list?</summary><p>Share one place at a time. Open the place in Google Maps or Apple Maps, tap Share and choose SpotJar. Check the name and address before you keep it.</p></details>
+      <details><summary>How do I save a TikTok or Instagram post?</summary><p>Tap Share on the post and choose SpotJar. Check the suggested place or keep the post as an idea and add the location later.</p></details>
+      <details><summary>Is SpotJar free?</summary><p>Yes. SpotJar is free to download and use on iPhone and Android.</p></details>
+      <details><summary>Can I use SpotJar offline without an account?</summary><p>Yes. You can save and organize personal spots on your device. You need a connection to look up places online and an account to plan group trips and vote with SpotSwipe.</p></details>
+      <details><summary>What happens to my data?</summary><p>Personal spots, notes and photos stay on your device. When you plan together, SpotJar stores the shared trip online so your group can see changes.</p></details>
+    </section>
+    <section class="container founder">
+      <!-- Add an approved portrait of Elias beside this note. -->
+      <h2>Why I built SpotJar</h2>
+      <p>I built SpotJar so a café you saved months ago can become your Saturday plan. Your personal spots stay on your device, even when you’re offline. If you have an idea for SpotJar, write to me.</p>
+      <p>Elias Rist · <a href="mailto:app.spotjar@gmail.com">app.spotjar@gmail.com</a></p>
+    </section>
+    <!-- Publish only with three approved trip outcomes, names, context and photos. -->
+    <template id="reviews">
+      <section class="container reviews">
+        <h2>Trips with SpotJar</h2>
+        <figure><blockquote></blockquote><figcaption></figcaption></figure>
+        <figure><blockquote></blockquote><figcaption></figcaption></figure>
+        <figure><blockquote></blockquote><figcaption></figcaption></figure>
+      </section>
+    </template>
+    <p class="container scope">For days out and trips with friends. SpotJar doesn’t book flights, handle expense reports or plan your commute.</p>
     <section class="download container" id="download" aria-labelledby="download-title">
-      <div class="download__inner"><div><h2 class="heading--accent" id="download-title">Download <span class="text-highlight text-highlight--orange"><span class="sentence-end">SpotJar.</span></span></h2><p class="download__lead">Available on the App Store and Google Play. Read what stays on your device in the <a href="./policy/">privacy policy</a>, or see how to <a href="./delete-account/">delete your SpotJar account</a>.</p><div class="store-badges"><a class="store-badge" href="https://apps.apple.com/at/app/spotjar/id6803794730" aria-label="Download on the App Store"><img src="./images/badges/app-store.svg" alt="Download on the App Store" width="180" height="60"></a><a class="store-badge" href="https://play.google.com/store/apps/details?id=com.spotjar.app&amp;hl=gsw"><img src="./images/badges/google-play.svg" alt="Get it on Google Play" width="180" height="60"></a></div></div><img src="./img/illustrations/spotjar-full.svg" alt="Illustration of a glass jar filled with colorful map pins and place photos" width="700" height="1100" loading="lazy" decoding="async"></div>
+      <div class="download__inner"><div><h2 class="heading--accent" id="download-title">Download <span class="text-highlight text-highlight--orange"><span class="sentence-end">SpotJar.</span></span></h2><p class="download__lead"><strong>SpotJar is free.</strong> Save personal spots offline without an account. Read what stays on your device in the <a href="./policy/">privacy policy</a>, or see how to <a href="./delete-account/">delete your SpotJar account</a>.</p><div class="store-badges"><a class="store-badge" href="https://apps.apple.com/at/app/spotjar/id6803794730" aria-label="Download on the App Store"><img src="./images/badges/app-store.svg" alt="Download on the App Store" width="180" height="60"></a><a class="store-badge" href="https://play.google.com/store/apps/details?id=com.spotjar.app&amp;hl=gsw"><img src="./images/badges/google-play.svg" alt="Get it on Google Play" width="180" height="60"></a></div>
+        </div><img src="./img/illustrations/spotjar-full.svg" alt="Illustration of a glass jar filled with colorful map pins and place photos" width="700" height="1100" loading="lazy" decoding="async"></div>
     </section>
   </main>
   <footer class="site-footer">
     <div class="container site-footer__inner">
       <div class="site-footer__brand"><a class="site-footer__logo" href="./" aria-label="SpotJar home"><img src="./img/logo-light.webp" alt="SpotJar" width="746" height="326" loading="lazy" decoding="async"></a><p>© 2026 SpotJar</p></div>
-      <ul><li><a href="./policy/">Privacy policy</a></li><li><a href="./imprint/">Imprint</a></li><li><a href="./delete-account/">Delete account</a></li></ul>
+      <ul><li><a href="./save-places/">Save places</a></li><li><a href="./vs/swipesights/">SpotJar vs. SwipeSights</a></li>
+        <li><a href="./policy/">Privacy policy</a></li><li><a href="./imprint/">Imprint</a></li><li><a href="./delete-account/">Delete account</a></li></ul>
       <nav class="language-switch" aria-label="Language">
         <a href="./" lang="en" hreflang="en" aria-current="page">EN</a>
         <a href="./de/" lang="de" hreflang="de">DE</a>

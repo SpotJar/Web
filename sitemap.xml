@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://spotjar.app/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://spotjar.app/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://spotjar.app/de/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://spotjar.app/" />
@@ -24,7 +24,7 @@
   </url>
   <url>
     <loc>https://spotjar.app/de/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://spotjar.app/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://spotjar.app/de/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://spotjar.app/" />
@@ -56,5 +56,33 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://spotjar.app/delete-account/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://spotjar.app/de/konto-loeschen/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://spotjar.app/delete-account/" />
+  </url>
+  <url>
+    <loc>https://spotjar.app/save-places/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spotjar.app/save-places/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://spotjar.app/de/save-places/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spotjar.app/save-places/" />
+  </url>
+  <url>
+    <loc>https://spotjar.app/de/save-places/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spotjar.app/save-places/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://spotjar.app/de/save-places/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spotjar.app/save-places/" />
+  </url>
+  <url>
+    <loc>https://spotjar.app/vs/swipesights/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spotjar.app/vs/swipesights/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://spotjar.app/de/vs/swipesights/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spotjar.app/vs/swipesights/" />
+  </url>
+  <url>
+    <loc>https://spotjar.app/de/vs/swipesights/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spotjar.app/vs/swipesights/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://spotjar.app/de/vs/swipesights/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spotjar.app/vs/swipesights/" />
   </url>
 </urlset>

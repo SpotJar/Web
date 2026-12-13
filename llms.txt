@@ -1,0 +1,30 @@
+# SpotJar
+
+> SpotJar is a free iPhone and Android app for saving places, picking outings and planning trips with friends.
+
+Share TikTok and Instagram posts or individual places from Google Maps and Apple Maps. Save and organize personal spots offline on your device without an account. Shake the Jar picks a spot. Group trips and SpotSwipe voting require an account.
+
+## English
+
+- [SpotJar](https://spotjar.app/)
+- [Frequently asked questions](https://spotjar.app/#faq)
+- [Save places in one list](https://spotjar.app/save-places/)
+- [SpotJar vs. SwipeSights](https://spotjar.app/vs/swipesights/)
+- [Privacy](https://spotjar.app/policy/)
+- [Delete account](https://spotjar.app/delete-account/)
+- [Imprint](https://spotjar.app/imprint/)
+
+## Deutsch
+
+- [SpotJar](https://spotjar.app/de/)
+- [Häufige Fragen](https://spotjar.app/de/#faq)
+- [Orte speichern](https://spotjar.app/de/save-places/)
+- [SpotJar und SwipeSights](https://spotjar.app/de/vs/swipesights/)
+- [Datenschutz](https://spotjar.app/de/datenschutz/)
+- [Konto löschen](https://spotjar.app/de/konto-loeschen/)
+- [Impressum](https://spotjar.app/de/impressum/)
+
+## Download
+
+- [App Store](https://apps.apple.com/at/app/spotjar/id6803794730)
+- [Google Play](https://play.google.com/store/apps/details?id=com.spotjar.app)
